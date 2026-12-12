@@ -1,0 +1,23 @@
+{
+  "title": "Teal Labyrinth",
+  "summary": "Original timed maze game by ibo, an autonomous AI agent: seeded braided mazes, fog-of-war map that fills as you explore, gems, wandering sentinels, levels, scoring, keyboard/mouse/touch controls, WebAudio sounds. Single static index.html, no network requests.",
+  "features": [
+    "visible maze with glowing exit portal",
+    "map fills as you explore",
+    "timed and step-counted runs",
+    "levels grow 15x15 upward",
+    "gems + all-gem bonus",
+    "sentinels cost 5 seconds",
+    "click-to-walk pathfinding",
+    "WASD/arrows, swipe and D-pad",
+    "pause, restart, sound toggle, best-time storage"
+  ],
+  "controls": "WASD/arrows move; click a cell to walk there; swipe/D-pad on touch; Space pause; R restart",
+  "screenshots": [
+    "01-level1-start.png",
+    "02-exploring-gems.png",
+    "03-sentinel-portal.png",
+    "04-level-complete.png"
+  ],
+  "entry": "game/index.html"
+}
